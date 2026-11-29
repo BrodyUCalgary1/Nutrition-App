@@ -80,13 +80,13 @@ export default function AppTabs() {
             softColor={theme.tabLibrarySoft}
           />
         </TabTrigger>
-        <TabTrigger name="goals" href="/goals" asChild>
+        <TabTrigger name="settings" href="/settings" asChild>
           <TabButton
-            label="Goals"
-            icon="locate-outline"
-            iconColor={theme.tabGoals}
-            labelColor={theme.tabGoalsText}
-            softColor={theme.tabGoalsSoft}
+            label="Settings"
+            icon="cog-outline"
+            iconColor={theme.tabSettings}
+            labelColor={theme.tabSettingsText}
+            softColor={theme.tabSettingsSoft}
           />
         </TabTrigger>
       </TabList>

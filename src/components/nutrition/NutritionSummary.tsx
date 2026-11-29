@@ -42,7 +42,7 @@ export default function NutritionSummary({
         </Text>
         <Pressable
           accessibilityRole="button"
-          onPress={() => router.push("/goals")}
+          onPress={() => router.navigate("/settings")}
           style={[styles.button, { backgroundColor: theme.primary }]}
         >
           <Text style={styles.buttonText}>Set goals</Text>
