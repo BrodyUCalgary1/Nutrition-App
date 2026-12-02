@@ -1,10 +1,9 @@
+import { AnimatedSplashOverlay } from "@/components/animated-icon";
+import { AuthProvider } from "@/context/AuthContext";
+import { NutritionProvider } from "@/context/NutritionContext";
 import { DarkTheme, DefaultTheme, Stack, ThemeProvider } from "expo-router";
 import * as SplashScreen from "expo-splash-screen";
 import { useColorScheme } from "react-native";
-
-import { AnimatedSplashOverlay } from "@/components/animated-icon";
-import { NutritionProvider } from "@/context/NutritionContext";
-
 SplashScreen.preventAutoHideAsync();
 
 export default function RootLayout() {
@@ -13,12 +12,14 @@ export default function RootLayout() {
   return (
     <ThemeProvider value={colorScheme === "dark" ? DarkTheme : DefaultTheme}>
       <AnimatedSplashOverlay />
-      <NutritionProvider>
-        <Stack screenOptions={{ headerShown: false }}>
-          <Stack.Screen name="(tabs)" />
-          <Stack.Screen name="add-food" options={{ presentation: "modal" }} />
-        </Stack>
-      </NutritionProvider>
+      <AuthProvider>
+        <NutritionProvider>
+          <Stack screenOptions={{ headerShown: false }}>
+            <Stack.Screen name="(tabs)" />
+            <Stack.Screen name="add-food" options={{ presentation: "modal" }} />
+          </Stack>
+        </NutritionProvider>
+      </AuthProvider>
     </ThemeProvider>
   );
 }

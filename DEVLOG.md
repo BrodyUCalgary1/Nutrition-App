@@ -188,3 +188,15 @@ _sidenote_
 
 - This project is starting to feel optional but im still grinding. Ai is taking a bigger seat since the last few changes ive shipped
   arent too exciting to me for some reason. So im not learning too much right now.
+
+  ### Dec 2nd 2026
+
+**Created**
+
+- Settings tab replaced the goals tab
+- created an env file
+- settings tab includes version #, goals, and signed in
+  **Learned**
+
+- Learning lots about supabase, including how your app can be vunerable, keys and urls, etc
+- Understanding env and how to protect from vunerabilites
